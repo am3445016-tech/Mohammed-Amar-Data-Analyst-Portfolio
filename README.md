@@ -48,8 +48,9 @@ Aspiring Data Analyst with hands-on experience in data cleaning, analysis, visua
 
 ## 📎 Project Files
 ## 📎 Project Links
-- Dashboard: [View Dashboard](https://github.com/am3445016-tech/Mohammed-Amar-Data-Analyst-Portfolio/blob/main/sales_dashboard.xlsx)
-- Presentation: [View PPT](https://github.com/am3445016-tech/Mohammed-Amar-Data-Analyst-Portfolio/blob/main/Sales_Analysis_Presentation.pptx)
+## 📎 Project Links
+- Dashboard: [View Dashboard](https://github.com/am3445016-tech/Mohammed-Amar-Data-Analyst-Portfolio/blob/main/dashboard.png)
+- Presentation: [View PPT](https://github.com/am3445016-tech/Mohammed-Amar-Data-Analyst-Portfolio/blob/main/Sales-Data-Analysis-and-Business-Insights.pptx)
 - Dataset: [View Dataset](https://github.com/am3445016-tech/Mohammed-Amar-Data-Analyst-Portfolio/blob/main/sales_data.xlsx)
 - 
 
